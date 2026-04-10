@@ -1,0 +1,21 @@
+# Example Terraform variables file
+# Copy this file to terraform.tfvars and customize the values
+
+# AWS region to deploy resources
+aws_region = "us-east-1"
+
+# Name of the project (used for Lambda function name and other resources)
+project_name = "cettatools-telebot"
+
+# Lambda function configuration
+lambda_timeout = 30        # Timeout in seconds
+lambda_memory_size = 512   # Memory size in MB
+
+# CloudWatch logs configuration
+log_retention_days = 30    # Log retention period in days
+
+# Telegram bot configuration
+telegram_bot_token = "YOUR_TELEGRAM_BOT_TOKEN_HERE"    # Bot token from @BotFather
+
+# RapidAPI configuration
+rapidapi_api_key = "YOUR_RAPIDAPI_API_KEY_HERE" # check README.md for more info
